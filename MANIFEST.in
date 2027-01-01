@@ -1,0 +1,4 @@
+include .gitattributes LICENSE README.md REFERENCE.md CITATION.cff pyproject.toml MANIFEST.in lakefile.toml lake-manifest.json lean-toolchain public_theorem_index.json symbol_redirects.json release_manifest.json Physis.lean
+recursive-include Physis *.lean
+recursive-include .github *.yml *.yaml *.py *.json *.txt
+recursive-include tests *.py

@@ -1,0 +1,36 @@
+{
+  "dist_info_files": {
+    "physis_dynamics-0.1.4.dist-info/METADATA": "c5c6fc9153412353e7eafccacdef596ea09a779d2a6c6b564a527e6bcd869215",
+    "physis_dynamics-0.1.4.dist-info/RECORD": "cba93a3ab7fc8fe1cf4bbfbd577e1a5a2d5ebe0382a9007db02d96942e5d4a81",
+    "physis_dynamics-0.1.4.dist-info/WHEEL": "ff309ddcdd65ebd02bc724dbf2bcc4a0ff53a5b61792a44548d383e4ebb19d3b",
+    "physis_dynamics-0.1.4.dist-info/entry_points.txt": "438cef44a359605acbad1c2df1a6da2d7e668989d72a8e145490bc9014bba970",
+    "physis_dynamics-0.1.4.dist-info/licenses/LICENSE": "61a195078c8d591bb2b2e8ef6e8e76cf0a19b560ca2046e2d5fa76b0d03f0989",
+    "physis_dynamics-0.1.4.dist-info/top_level.txt": "fcc6da26647a4be8a73336a3f5ac90e395f7b2e77f21a07a6b3596d29fc3b227"
+  },
+  "dist_name": "physis-dynamics",
+  "expected_wheel_generator": "setuptools (80.9.0)",
+  "installed_file_count": 8,
+  "installed_files": {
+    "physis_dynamics/__init__.py": "5328ee76436b8d9606dd2284aa616271b0ef6dad23ca716d8de1e05f2780e450",
+    "physis_dynamics/__main__.py": "ff13d344617f0f3e791739054368eef8c5a9a595b8749a6bb31ca74dd57faf71",
+    "physis_dynamics/bridge.py": "8024f330251498f3a450e976a285c899797aa25dad9bfd1c07a1dc8f8def5b6d",
+    "physis_dynamics/certificates.py": "301c8c41710d5294c44d6d75b2f7113df23e4b5635921b118f02bee145738530",
+    "physis_dynamics/developmental.py": "f7d55d2a5a7b9d6ea2c0470200d8a6916d7c1b2bfba06b8f50fe48504ff3653d",
+    "physis_dynamics/discrete_modal.py": "21cd9fb0e049e4a462666274ba820bc2b84905ebbcbf947d5f2e5da348062ba2",
+    "physis_dynamics/epistemic.py": "70c5a0dca964783e2f4e7f50e5937effafa2fb5d19912946d9276781ddd86295",
+    "physis_dynamics/public_theorem_index.json": "1f4fa08db694dcce1c620171ce38e99da614c21697074d2bc178c4a64c5fb80a"
+  },
+  "py_pkg": "physis_dynamics",
+  "repo": "physis",
+  "schema_version": "open-library-approved-payload-manifest/v2",
+  "source_anchor_sha256": {
+    "CITATION.cff": "cc28cc70bb93efa3cab6c64aadcc9357e411b8e41197d36ecf5b76d7e99ee909",
+    "LICENSE": "61a195078c8d591bb2b2e8ef6e8e76cf0a19b560ca2046e2d5fa76b0d03f0989",
+    "README.md": "70dbf26ebaf62216425a42a21ebdc8b5104c4f3667ceb5c317cc084ae7392d9b",
+    "pyproject.toml": "a1d7f9545f7aa56f28042ea6a312c2f607e7b8105e4146431cbdb1a89bffe60f"
+  },
+  "source_date_epoch": 1798761600,
+  "version": "0.1.4",
+  "wheel_dist_info_sha256": "d07ed654d0d7afeaa338c2e0386d8ae2b60598314fa6aab75ad46d183ad2d1af",
+  "wheel_installed_payload_sha256": "42f3694f825bfb4b5f297d69601fbfdb0b84d2b678095abee157dee0de87def2"
+}

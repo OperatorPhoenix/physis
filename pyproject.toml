@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools==80.9.0", "wheel==0.48.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "physis-dynamics"
+version = "0.1.4"
+description = "Continuous developmental physics (D1-D6, PL1-PL7) and positive-cone discrete embodied modal dynamics."
+readme = "README.md"
+license = "LicenseRef-MITNC-1.1"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.24",
+    "arche-dynamics>=0.1.6,<0.2",
+    "theia-dynamics>=0.1.6,<0.2",
+]
+
+[project.urls]
+Homepage = "https://github.com/OperatorPhoenix/physis"
+Repository = "https://github.com/OperatorPhoenix/physis"
+
+[project.scripts]
+physis-dynamics = "physis_dynamics.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+"*" = ["*.json", "*.md", "*.txt"]

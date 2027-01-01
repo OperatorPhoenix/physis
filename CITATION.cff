@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: If you use this software, formal proof library, or research manuscript collection, please cite
+  it using the metadata below (released under MITNC-1.1).
+type: software
+title: 'PHYSIS (physis-dynamics): Closed-Grammar Continuous Developmental Physics, Discrete Positive-Cone
+  Control, and Bridge Laws'
+version: 0.1.4
+date-released: '2027-01-01'
+authors:
+- family-names: Phoenix
+  alias: OperatorPhoenix
+  website: https://github.com/OperatorPhoenix
+repository-code: https://github.com/OperatorPhoenix/physis
+url: https://github.com/OperatorPhoenix/open-library
+license-url: https://github.com/OperatorPhoenix/physis/blob/main/LICENSE
+abstract: Standalone Lean 4 and exact-rational Python library (`physis-dynamics`) formalizing bounded
+  7-species continuous developmental contracts, three-proposition Naka-Rushton Weber normalization, S_K-equivariant
+  Byrnes residual-assessor steering, discrete positive-cone loop breakers, and the continuous-discrete
+  correspondence bridge with five conditional obstructions.
+keywords:
+- physis
+- developmental-systems
+- embodied-control
+- equivariance
+- weber-normalization
+- continuous-discrete-bridge
+- lean4
+references:
+- type: report
+  title: 'P09: Closed-Grammar Developmental Physics, Blind Physical Worlds, and Non-Invasive Observatories
+    for Embodied Systems'
+  authors:
+  - family-names: Phoenix
+    alias: OperatorPhoenix
+    website: https://github.com/OperatorPhoenix
+  year: 2027
+  url: https://github.com/OperatorPhoenix/open-library/blob/main/papers/manuscripts/P09_developmental_physics_and_embodied_systems.md

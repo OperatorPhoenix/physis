@@ -1,0 +1,30 @@
+{
+  "canonical_source_revision": "f4301b80e009dd91c6c2f671c394a31490a7b162",
+  "github_repo": "physis",
+  "intended_public_release_date": "2027-01-01",
+  "lean_root_namespace": "Physis",
+  "lean_toolchain": "leanprover/lean4:v4.32.1",
+  "license": "LicenseRef-MITNC-1.1",
+  "package": "physis-dynamics",
+  "repository_url": "https://github.com/OperatorPhoenix/physis",
+  "schema_version": "open-library-release-manifest/v1",
+  "source_date_epoch": 1798761600,
+  "theorem_index_summary": {
+    "compiler_auxiliary_count": 291,
+    "declaration_count": 1037,
+    "module_count": 36,
+    "nonstandard_axiom_count": 0,
+    "primary_declaration_count": 746,
+    "primary_theorem_count": 497,
+    "primary_theorem_extents": {
+      "law": 486,
+      "point": 11
+    },
+    "sorry_count": 0
+  },
+  "upstream_pins": {
+    "arche-dynamics": "f720290e39d7e282e2d97f2bce05de5dc96db210",
+    "theia": "93c83fe25a1783a3706cd325d8875fc76d725d34"
+  },
+  "version": "0.1.4"
+}
